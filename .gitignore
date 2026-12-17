@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Blender backups and local caches. Keep source .blend scenes trackable.
+*.blend[0-9]*
+*.blend@
+blendcache_*/
+*.bphys
